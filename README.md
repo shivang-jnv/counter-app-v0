@@ -1,36 +1,83 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Modern Counter App
+
+A sleek, responsive counter application built with React, TypeScript, and Tailwind CSS featuring smooth animations and a monochromatic design.
+
+## Features
+
+- **Increment/Decrement**: Adjust the counter value with smooth button interactions
+- **Reset Functionality**: Reset counter back to zero instantly
+- **Smooth Animations**: Counter scales up when changed, buttons have hover/active states
+- **Responsive Design**: Works seamlessly across all device sizes
+- **Monochromatic Theme**: Clean grayscale design with subtle shadows and gradients
+- **TypeScript**: Full type safety throughout the application
+- **Status Indicators**: Visual feedback for positive, negative, and zero values
+
+## Tech Stack
+
+- **Framework**: Next.js 14+ (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Animations**: CSS Transitions via Tailwind
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Node.js 18+ 
+- npm, yarn, or pnpm
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Installation
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Download or clone this project
+2. Install dependencies:
+   \`\`\`bash
+   npm install
+   # or
+   yarn install
+   # or
+   pnpm install
+   \`\`\`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+3. Run the development server:
+   \`\`\`bash
+   npm run dev
+   # or
+   yarn dev
+   # or
+   pnpm dev
+   \`\`\`
 
-## Learn More
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-To learn more about Next.js, take a look at the following resources:
+## Usage
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Increment**: Click the "+" button to increase the counter
+- **Decrement**: Click the "-" button to decrease the counter  
+- **Reset**: Click the "Reset" button to return counter to zero
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The counter display will briefly scale up when the value changes, and the status indicator will show different states for positive (↑), negative (↓), and zero (○) values.
 
-## Deploy on Vercel
+## Project Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+\`\`\`
+├── app/
+│   ├── page.tsx          # Main page component
+│   ├── layout.tsx        # Root layout
+│   └── globals.css       # Global styles
+├── components/
+│   └── counter.tsx       # Counter component with logic
+└── README.md
+\`\`\`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Customization
+
+The counter app uses a monochromatic color scheme with Tailwind CSS. You can easily customize:
+
+- **Colors**: Modify the gray scale values in `counter.tsx`
+- **Animations**: Adjust transition durations and transform scales
+- **Layout**: Change spacing, sizing, and responsive breakpoints
+- **Functionality**: Extend with features like step size, min/max values, or persistence
+
+## License
+
+This project is open source and available under the MIT License.
